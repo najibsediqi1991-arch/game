@@ -1,0 +1,18 @@
+{
+  "name": "STREET RACING X — NEXT GENERATION EDITION",
+  "short_name": "SRX",
+  "description": "3D open-world street racing game with 9 cars, realistic damage, drift physics, and career progression.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#08090C",
+  "theme_color": "#08090C",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

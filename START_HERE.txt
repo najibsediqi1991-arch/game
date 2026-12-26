@@ -1,0 +1,22 @@
+STREET RACING X — NEXT GENERATION EDITION
+
+اجرای بازی در ویندوز
+فایل فشرده را کامل استخراج کن. وارد پوشه بازی شو و روی PLAY.cmd دوبار کلیک کن.
+اگر Node.js نصب نیست، نسخه LTS را از https://nodejs.org/ بگیر.
+پنجره مشکی تا پایان بازی باز بماند. اگر مرورگر باز نشد آدرس داخل پنجره را در مرورگر وارد کن.
+در تنظیمات، برای Intel UHD ابتدا Medium را امتحان کن. در صورت کندی Low را انتخاب کن.
+ذخیره‌ها به مرورگر و آدرس بازی وابسته‌اند. اجرای بازی روی پورت جدید ممکن است با پروفایل تازه شروع شود.
+
+W / S = accelerate / brake or reverse
+A / D = steer
+Space = handbrake
+Shift = nitro
+C = cycle cameras, including hood and bumper
+
+The bundled production build works with Node.js and PLAY.cmd without installing npm packages.
+To keep using an existing save, run the site under exactly the same browser profile, hostname and port as before.
+Development with Node 22.12+ or 24 LTS: npm ci, npm run lint, npm run build.
+The source retains the existing roster, modes, local save key and controls. The main car remains the CLS 500.
+See ASSET_CREDITS.md and screenshots/ for sources and actual browser captures.
+
+Tested with Chromium using software WebGL at 1024 x 576. The production build, type check, garage, night free drive and acceleration were checked. The local Node server was tested on Linux. Windows shell startup, physical GPU performance, the GPU-only effects, all six modes and individual vehicle tuning still need device testing. The sky is a rotating HDR panorama. Reflections use environment and cube maps. No new screen-space reflection or ambient occlusion pass was added. The city retains its original road network. Signals animate visually and do not control traffic. Indicators respond to steering input. The layered sound is a hybrid recording and synthesis system.
